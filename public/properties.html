@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lambodra | Properties</title>
+    <meta name="description" content="Browse land and plots for sale around Ranchi, Jharkhand. Filter by city, price and status.">
+    <meta property="og:title" content="Properties | Lambodra">
+    <meta property="og:description" content="Search and filter available plots with Lambodra.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/logo.png">
+
+
+    <link rel="stylesheet" href="prop.css">
+    <link rel="stylesheet" href="app.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+    <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Lambodra Logo">
+    </a>
+
+    <div class="brand-copy">
+
+        <a href="index.html">
+            <h1>Lambodra</h1>
+        </a>
+
+        <span>
+            Construction & Estates
+        </span>
+
+    </div>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false">
+        <span aria-hidden="true">⋮</span>
+    </button>
+
+    <nav id="mainNav">
+
+        <a href="index.html">Home</a>
+
+        <a href="properties.html">
+            Properties
+        </a>
+
+        <a href="index.html#why">
+            Why Us
+        </a>
+
+        <a href="index.html#process">
+            Process
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+<section class="page-hero">
+
+    <p class="page-label">
+        LAMBODRA PROPERTIES
+    </p>
+
+    <h2>
+        Find Your
+        <span>Perfect Place.</span>
+    </h2>
+
+    <p>
+        Explore premium land and property
+        opportunities across Jharkhand.
+    </p>
+
+</section>
+
+
+<section class="property-section">
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            OUR PROPERTIES
+        </p>
+
+        <h2>
+            Featured
+            <span>Opportunities</span>
+        </h2>
+
+        <p>
+            Browse our selected properties and
+            find an opportunity that matches your goals.
+        </p>
+
+    </div>
+
+
+    <form class="filter-bar" id="filterForm" role="search" autocomplete="off">
+
+        <label class="field grow">
+            <span>Search</span>
+            <input type="search" name="q" placeholder="Location or keyword" maxlength="80">
+        </label>
+
+        <label class="field">
+            <span>City</span>
+            <select name="city"><option value="">All cities</option></select>
+        </label>
+
+        <label class="field">
+            <span>Min price (₹ Lakh)</span>
+            <input type="number" name="minPrice" min="0" step="1" placeholder="0">
+        </label>
+
+        <label class="field">
+            <span>Max price (₹ Lakh)</span>
+            <input type="number" name="maxPrice" min="0" step="1" placeholder="Any">
+        </label>
+
+        <label class="field">
+            <span>Sort by</span>
+            <select name="sort">
+                <option value="newest">Newest first</option>
+                <option value="price_asc">Price: low to high</option>
+                <option value="price_desc">Price: high to low</option>
+                <option value="area_desc">Largest area</option>
+            </select>
+        </label>
+
+    </form>
+
+    <div class="filter-buttons" id="statusButtons">
+        <button type="button" class="active" data-status="">All</button>
+        <button type="button" data-status="new">New</button>
+        <button type="button" data-status="premium">Premium</button>
+        <button type="button" data-status="standard">Standard</button>
+        <button type="button" class="reset-btn" id="resetFilters">Reset</button>
+    </div>
+
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+    <div id="propertyList" aria-live="polite">
+        <p class="state-msg">Loading properties…</p>
+    </div>
+
+    <nav class="pagination" id="pagination" aria-label="Pagination"></nav>
+
+</section>
+
+
+<section class="map-section">
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            LOCATION
+        </p>
+
+        <h2>
+            Find Us in
+            <span>Ranchi.</span>
+        </h2>
+
+        <p>
+            Explore our location and surrounding connectivity.
+        </p>
+
+    </div>
+
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14674.727626268828!2d85.31946545!3d23.34410105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e1b4e4d93ad5%3A0x2c27a6e7e816de5a!2sRanchi%2C%20Jharkhand!5e0!3m2!1sen!2sin!4v1659440217700!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+
+</section>
+
+
+<section class="booking-section" id="contact">
+
+    <p class="section-label light">
+        PROPERTY ENQUIRY
+    </p>
+
+    <h2>
+        Ready to Find
+        <span>Your Property?</span>
+    </h2>
+
+    <p>
+        Speak with the Lambodra team today.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a class="booking-btn"
+           href="tel:+919279750060">
+            Call +91 92797 50060
+        </a>
+
+        <a class="whatsapp-btn"
+           href="https://wa.me/919279750060"
+           target="_blank">
+            WhatsApp
+        </a>
+
+    </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send us an enquiry</h3>
+            <label class="field"><span>Your name</span><input name="name" required minlength="2" maxlength="100" autocomplete="name"></label>
+            <label class="field"><span>Phone</span><input name="phone" type="tel" required maxlength="20" autocomplete="tel" placeholder="+91 98765 43210"></label>
+            <label class="field"><span>What are you looking for?</span><textarea name="message" rows="3" maxlength="1000" placeholder="Location, budget, plot size…"></textarea></label>
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="form-msg" role="status"></p>
+            <button class="btn-primary" type="submit">Request a call back</button>
+        </form>
+
+
+</section>
+
+
+<footer>
+
+    <div class="footer-brand">
+
+        <h2>Lambodra</h2>
+
+        <p>
+            Construction & Estates
+        </p>
+
+        <p>
+            Crafting landmarks.
+            Creating legacies.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h3>Pages</h3>
+
+        <a href="index.html">Home</a>
+
+        <a href="properties.html">
+            Properties
+        </a>
+
+        <a href="index.html#why">
+            Why Us
+        </a>
+
+        <a href="index.html#process">
+            Process
+        </a>
+
+    </div>
+
+
+    <div>
+
+        <h3>Contact</h3>
+
+        <a href="tel:+919279750060">
+            +91 92797 50060
+        </a>
+
+        <a href="https://wa.me/919279750060"
+           target="_blank">
+            WhatsApp
+        </a>
+
+    </div>
+
+</footer>
+
+
+<div class="copyright">
+    © 2026 Lambodra Construction & Estates.
+    All Rights Reserved.
+</div>
+
+
+<a href="https://wa.me/919279750060"
+   target="_blank"
+   class="floating-whatsapp">
+    WhatsApp
+</a>
+
+
+
+<dialog class="enquiry-dialog" id="enquiryDialog">
+    <form method="dialog" class="dialog-close-row">
+        <button class="dialog-close" aria-label="Close">✕</button>
+    </form>
+    <h3>Enquire about <span id="enquiryPropertyName">this property</span></h3>
+    <form class="enquiry-form" id="enquiryForm" novalidate>
+        <input type="hidden" name="property_id">
+        <label class="field"><span>Your name</span><input name="name" required minlength="2" maxlength="100" autocomplete="name"></label>
+        <label class="field"><span>Phone</span><input name="phone" type="tel" required maxlength="20" autocomplete="tel" placeholder="+91 98765 43210"></label>
+        <label class="field"><span>Message (optional)</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-msg" id="enquiryMsg" role="status"></p>
+        <button class="btn-primary" type="submit">Send enquiry</button>
+    </form>
+</dialog>
+
+<script src="js/common.js"></script>
+<script src="js/properties.js"></script>
+
+</body>
+</html>
