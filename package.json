@@ -1,0 +1,27 @@
+{
+  "name": "lambodra-estates",
+  "version": "2.1.0",
+  "description": "Full-stack real-estate listing platform for Lambodra Construction & Estates (Express + MySQL + vanilla JS).",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "db:init": "node server/scripts/init-db.js",
+    "db:seed": "node server/scripts/init-db.js --seed",
+    "db:demo": "node server/scripts/init-db.js --demo",
+    "admin:create": "node server/scripts/create-admin.js",
+    "test": "node --test test/helpers.test.js test/validators.test.js test/frontend.test.js test/api.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Kishan Kumar",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0"
+  }
+}
